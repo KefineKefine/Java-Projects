@@ -1,0 +1,12 @@
+PRINT SETTINGS:
+
+Printer
+HP DeskJet 2700 series
+
+(unconfirmed if works on laser printer)
+
+Scale
+Actual Size (100%)
+
+Quality
+1200 dpi (fine)
